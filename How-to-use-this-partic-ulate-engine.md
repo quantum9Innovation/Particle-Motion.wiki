@@ -1,5 +1,5 @@
 # For Demos
-Definitely see (this website simulator)[https://quantum9innovation.github.io/disease] modelling the Corona virus and check out the well-commented code (great learning resource!)
+Definitely see [this website simulator](https://quantum9innovation.github.io/disease) modelling the Corona virus and check out the well-commented code (great learning resource!)
 
 # For Tutorials
 See the next page in this wiki: Elementary Particle Motion, and then definitely check out Basic Usage Techniques for a step-by-step setup and usage guide. Good luck!
